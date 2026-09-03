@@ -1,18 +1,14 @@
 import Image from 'next/image'
-import TestimoniosCarouselV2, { type Testimonio } from '@/components/landing/TestimoniosCarouselV2'
+import { type Testimonio } from '@/components/landing/TestimoniosCarouselV2'
+import TestimoniosCarouselMobile from '@/components/landing/TestimoniosCarouselMobile'
 import CasosCarouselMobile from '@/components/landing/CasosCarouselMobile'
 import { type Caso } from '@/components/landing/CasosCarousel'
 import ContactoMobile from '@/components/landing/ContactoMobile'
 
 const MANIFIESTO = [
-  `Después de muchos años trabajando con equipos entendimos algo muy simple:
-Muchos problemas que parecen de negocio en realidad tienen un origen profundamente humano.`,
-  `La emoción es el elemento más inestable y al mismo tiempo más poderoso de cualquier organización.
-No se ve. No se mide fácilmente.
-Pero transforma todo.`,
-  `En Laborativo aprendimos a trabajar con ella.
-Diseñamos experiencias donde la emoción sea una herramienta y no un accidente.
-Porque sin emoción nada cambia.`,
+  `Después de años con equipos entendimos algo simple: muchos problemas que parecen de negocio tienen un origen profundamente humano.`,
+  `La emoción es lo más inestable y lo más poderoso de una organización. No se ve, no se mide fácil. Pero lo transforma todo.`,
+  `A través de nuestras experiencias convertimos la emoción en herramienta. Porque sin esta nada cambia.`,
 ]
 
 const DIMENSIONES_COPY = [
@@ -164,13 +160,13 @@ const CASOS: Caso[] = [
 const EXPERIENCIAS = [
   {
     titulo: 'Experiencias indoor:',
-    descripcion: 'Las experiencias de ambientes cerrados en la educación experiencial permiten un aprendizaje detallado y preciso. Esta configuración facilita la implementación de simulaciones complejas y proporciona un espacio seguro para la retroalimentación inmediata y la profundización en los conceptos.',
+    descripcion: 'Los ambientes cerrados permiten un aprendizaje detallado y preciso en simulaciones complejas y un espacio seguro para la retroalimentación inmediata.',
     keywords: 'claridad – enfoque',
-    img: '/img/experiencias/indoor.webp',
+    img: '/img/experiencias/indoor-mirror.jpg',
   },
   {
     titulo: 'Experiencias outdoor:',
-    descripcion: 'Las experiencias al aire libre abren la oportunidad de trabajar en las habilidades prácticas que quedan expuestas a medida que se está más inmerso en las actividades propuestas. Enfrentar desafíos reales y desarrollar una conexión profunda con el medio ambiente y el equipo enriquece el aprendizaje con experiencias tangibles y memorables.',
+    descripcion: 'El aire libre saca a relucir las habilidades prácticas en medio de desafíos reales y conexión con el entorno, el equipo apropia aprendizajes tangibles y memorables.',
     keywords: 'flexibilidad – apertura',
     img: '/img/experiencias/outdoor.webp',
   },
@@ -250,7 +246,7 @@ export default function LandingMobile() {
         <div style={{
           position: 'absolute',
           right: 30,
-          bottom: 80,
+          top: 29,
           display: 'flex',
           flexDirection: 'column',
           alignItems: 'center',
@@ -269,7 +265,7 @@ export default function LandingMobile() {
             <path d="M7 0V32M1 26L7 34L13 26" stroke="currentColor" strokeWidth="1.5" strokeLinecap="square" />
           </svg>
         </div>
-        <section style={{ padding: '24px 20px 48px' }}>
+        <section style={{ padding: '24px 20px 110px' }}>
           <Image
             src="/brand/laborativo-logo.png"
             alt="Laborativo"
@@ -278,30 +274,29 @@ export default function LandingMobile() {
             style={{ objectFit: 'contain', display: 'block', marginLeft: -12, filter: 'invert(1) brightness(2)' }}
             priority
           />
+        </section>
+
+        <section style={{ padding: '140px 20px 54px' }}>
+          <span className="tag" style={{ background: '#fff', color: 'var(--ink)' }}>Manifiesto</span>
           <h1 style={{
             fontWeight: 900,
-            fontSize: 'clamp(36px, 11vw, 52px)',
-            lineHeight: 0.92,
+            fontSize: 'clamp(26px, 7.5vw, 38px)',
+            lineHeight: 0.95,
             letterSpacing: '-0.025em',
-            paddingBottom: '0.08em',
-            marginTop: 48,
+            margin: '18px 0 0',
             color: '#fff',
           }}>
             consultoría creativa basada en la emoción.
           </h1>
-        </section>
-
-        <section style={{ padding: '48px 20px 64px' }}>
-          <span className="tag" style={{ background: '#fff', color: 'var(--ink)' }}>Manifiesto</span>
-          <div style={{ marginTop: 22 }}>
+          <div style={{ marginTop: 20 }}>
             {MANIFIESTO.map((parrafo, i) => (
               <p
                 key={i}
                 style={{
-                  fontSize: 16,
+                  fontSize: 13,
                   lineHeight: 1.5,
                   fontWeight: 500,
-                  margin: i === 0 ? 0 : '24px 0 0',
+                  margin: i === 0 ? 0 : '14px 0 0',
                   whiteSpace: 'pre-line',
                   color: '#fff',
                 }}
@@ -327,7 +322,7 @@ export default function LandingMobile() {
             <h2 style={{ fontWeight: 900, fontSize: 'clamp(26px, 7vw, 32px)', lineHeight: .98, letterSpacing: '-0.025em', marginTop: 16 }}>
               No queremos certificar la teoría, queremos resolver los temas comunes con experiencias extraordinarias.
             </h2>
-            <p style={{ marginTop: 14, fontSize: 14, lineHeight: 1.5, fontWeight: 500, color: 'var(--ink-2)' }}>
+            <p style={{ marginTop: 14, fontSize: 13, lineHeight: 1.5, fontWeight: 500, color: 'var(--ink-2)' }}>
               Nos dedicamos a desarrollar programas / talleres de transformación cultural enmarcados en cuatro dimensiones.
             </p>
           </div>
@@ -355,27 +350,28 @@ export default function LandingMobile() {
 
       {/* Experiencias indoor / outdoor */}
       <section style={{ borderBottom: '1.5px solid var(--ink)', background: '#0A0A0A' }}>
-        {EXPERIENCIAS.map((exp, i) => (
+        {EXPERIENCIAS.map((exp) => (
           <div key={exp.titulo} style={{
             position: 'relative',
-            minHeight: 300,
+            minHeight: 260,
             padding: '40px 24px 32px',
             display: 'flex',
             flexDirection: 'column',
             color: '#fff',
-            borderTop: i === 1 ? '1.5px solid #fff' : 'none',
-            background: `linear-gradient(rgba(10,10,10,.5), rgba(10,10,10,.62)), url('${exp.img}') center/cover no-repeat`,
+            background: exp.img.includes('indoor')
+              ? `linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('${exp.img}') center/cover no-repeat`
+              : `url('${exp.img}') center/cover no-repeat`,
           }}>
-            <div style={{ textAlign: 'center' }}>
-              <h2 style={{ fontWeight: 900, fontSize: 'clamp(30px, 8vw, 40px)', lineHeight: 0.98, letterSpacing: '-0.025em', color: '#fff' }}>
+            <div style={{ textAlign: 'left', maxWidth: '70%' }}>
+              <h2 style={{ fontWeight: 900, fontSize: 22, lineHeight: 1.05, letterSpacing: '-0.5px', color: '#fff' }}>
                 {exp.titulo}
               </h2>
-              <p style={{ marginTop: 16, fontSize: 14, lineHeight: 1.6, fontWeight: 500, color: '#fff' }}>
+              <p style={{ marginTop: 16, fontSize: 13, lineHeight: 1.6, fontWeight: 500, color: '#fff' }}>
                 {exp.descripcion}
               </p>
             </div>
-            <div style={{ marginTop: 'auto', paddingTop: 28, textAlign: 'center' }}>
-              <span className="tag" style={{ background: '#fff', color: 'var(--ink)' }}>{exp.keywords}</span>
+            <div style={{ marginTop: 'auto', paddingTop: 28, textAlign: 'left' }}>
+              <span className="tag" style={{ background: '#fff', color: 'var(--ink)', fontSize: 9, padding: '3px 8px' }}>{exp.keywords}</span>
             </div>
           </div>
         ))}
@@ -386,7 +382,7 @@ export default function LandingMobile() {
         <span className="tag">Nuestros amigos</span>
         <p style={{
           marginTop: 24,
-          fontSize: 15,
+          fontSize: 13,
           lineHeight: 1.55,
           fontWeight: 500,
           color: 'var(--ink)',
@@ -409,14 +405,14 @@ export default function LandingMobile() {
         <div style={{ marginBottom: 22 }}>
           <span className="tag">Testimonios</span>
         </div>
-        <TestimoniosCarouselV2 testimonios={TESTIMONIOS} />
+        <TestimoniosCarouselMobile testimonios={TESTIMONIOS} />
       </section>
 
       {/* Contacto */}
       <ContactoMobile />
 
       {/* Footer */}
-      <footer style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: 6, fontSize: 9, color: 'var(--mute)', letterSpacing: '.08em', textTransform: 'uppercase', fontWeight: 600 }}>
+      <footer style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: 6, fontSize: 9, color: 'var(--ink)', letterSpacing: '.08em', textTransform: 'uppercase', fontWeight: 600, background: '#D9D9D9' }}>
         <span>Laborativo / Consultoría Creativa Basada en la Emoción</span>
         <span>Quicklink · V2.4</span>
       </footer>

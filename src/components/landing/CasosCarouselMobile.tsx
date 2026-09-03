@@ -95,12 +95,12 @@ export default function CasosCarouselMobile({ casos }: Props) {
           </h3>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             {active.descriptionLead && (
-              <p style={{ fontSize: 14, lineHeight: 1.55, fontWeight: 800, color: 'var(--ink)', margin: 0 }}>
+              <p style={{ fontSize: 13, lineHeight: 1.55, fontWeight: 800, color: 'var(--ink)', margin: 0 }}>
                 {active.descriptionLead}
               </p>
             )}
             {active.description.split('\n\n').map((p, i) => (
-              <p key={i} style={{ fontSize: 14, lineHeight: 1.55, fontWeight: 500, color: 'var(--ink-2)', margin: 0 }}>
+              <p key={i} style={{ fontSize: 13, lineHeight: 1.55, fontWeight: 500, color: 'var(--ink-2)', margin: 0 }}>
                 {p}
               </p>
             ))}

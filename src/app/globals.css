@@ -256,6 +256,10 @@ button { font-family: inherit; }
   from { width: 0; }
   to { width: 100%; }
 }
+@keyframes testimonioFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
 @media (max-width: 768px) {
   .testimonios-nav { width: 48px; height: 48px; }
 }

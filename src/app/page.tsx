@@ -382,24 +382,28 @@ export default function Home() {
             {EXPERIENCIAS.map((exp, i) => (
               <div key={exp.titulo} style={{
                 position: 'relative',
-                minHeight: 'clamp(400px, 50vh, 520px)',
+                minHeight: 'clamp(340px, 42vh, 440px)',
                 padding: '56px 56px',
                 display: 'flex',
                 flexDirection: 'column',
                 color: '#fff',
-                borderLeft: i === 1 ? '1.5px solid #fff' : 'none',
-                background: `linear-gradient(rgba(10,10,10,.5), rgba(10,10,10,.6)), url('${exp.img}') center/cover no-repeat`,
+                background: `linear-gradient(to ${i === 0 ? 'right' : 'left'}, rgba(10,10,10,.42) 0%, rgba(10,10,10,.52) 55%, rgba(10,10,10,.98) 100%), url('${exp.img}') center/cover no-repeat`,
               }}>
-                <div style={{ maxWidth: 560, margin: '0 auto', textAlign: 'center' }}>
-                  <h2 style={{ fontWeight: 900, fontSize: 'clamp(34px, 3.4vw, 52px)', lineHeight: 0.95, letterSpacing: '-0.025em', color: '#fff' }}>
+                <div style={{
+                  maxWidth: 560,
+                  marginLeft: i === 0 ? 'auto' : 0,
+                  marginRight: i === 1 ? 'auto' : 0,
+                  textAlign: i === 0 ? 'right' : 'left',
+                }}>
+                  <h2 style={{ fontWeight: 900, fontSize: 26, lineHeight: 1, letterSpacing: '-0.5px', color: '#fff' }}>
                     {exp.titulo}
                   </h2>
-                  <p style={{ margin: '22px auto 0', fontSize: 15, lineHeight: 1.6, fontWeight: 500, color: '#fff', maxWidth: '46ch' }}>
+                  <p style={{ margin: i === 0 ? '22px 0 0 auto' : '22px auto 0 0', fontSize: 15, lineHeight: 1.6, fontWeight: 500, color: '#fff', maxWidth: '46ch' }}>
                     {exp.descripcion}
                   </p>
                 </div>
-                <div style={{ marginTop: 'auto', paddingTop: 40, textAlign: 'center' }}>
-                  <span className="tag" style={{ background: '#fff', color: 'var(--ink)' }}>{exp.keywords}</span>
+                <div style={{ marginTop: 'auto', paddingTop: 40, textAlign: i === 0 ? 'right' : 'left' }}>
+                  <span className="tag" style={{ background: '#fff', color: 'var(--ink)', fontSize: 9, padding: '3px 8px' }}>{exp.keywords}</span>
                 </div>
               </div>
             ))}
@@ -454,7 +458,7 @@ export default function Home() {
         <Contacto />
 
         {/* Footer */}
-        <footer style={{ padding: '24px 56px', display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--mute)', letterSpacing: '.08em', textTransform: 'uppercase', fontWeight: 600 }}>
+        <footer style={{ padding: '24px 56px', display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--ink)', letterSpacing: '.08em', textTransform: 'uppercase', fontWeight: 600, background: '#D9D9D9' }}>
           <span>Laborativo / Consultoría Creativa Basada en la Emoción</span>
           <span>Quicklink · V2.4</span>
         </footer>
