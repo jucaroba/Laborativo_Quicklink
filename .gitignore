@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# secreto del endpoint de contacto (no versionar)
+/deploy/contact-config.php
+
 # vercel
 .vercel
 
