@@ -4,7 +4,10 @@ import { Resend } from 'resend'
 const resend = new Resend(process.env.RESEND_API_KEY)
 
 const FROM = process.env.CONTACT_FROM_EMAIL ?? 'onboarding@resend.dev'
-const TO = process.env.CONTACT_TO_EMAIL ?? 'linamaria@laborativo.com'
+const TO = (process.env.CONTACT_TO_EMAIL ?? 'linamaria@laborativo.com')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean)
 
 function escapeHtml(value: string): string {
   return value
@@ -66,7 +69,7 @@ export async function POST(request: Request) {
   try {
     const result = await resend.emails.send({
       from: `Quicklink <${FROM}>`,
-      to: [TO],
+      to: TO,
       replyTo: email,
       subject,
       text,

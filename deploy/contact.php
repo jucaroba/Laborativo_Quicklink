@@ -26,6 +26,7 @@ if (!is_array($cfg) || empty($cfg['key'])) {
 $KEY  = $cfg['key'];
 $FROM = $cfg['from'] ?? 'onboarding@resend.dev';
 $TO   = $cfg['to']   ?? 'linamaria@laborativo.com';
+$TO   = is_array($TO) ? array_values($TO) : [$TO];
 
 $body = json_decode(file_get_contents('php://input'), true);
 if (!is_array($body)) fail(400, 'Body inválido');
@@ -63,7 +64,7 @@ $html = '<div style="font-family: -apple-system, BlinkMacSystemFont, \'Segoe UI\
 
 $payload = json_encode([
   'from'     => "Quicklink <$FROM>",
-  'to'       => [$TO],
+  'to'       => $TO,
   'reply_to' => $email,
   'subject'  => $subject,
   'text'     => $text,
