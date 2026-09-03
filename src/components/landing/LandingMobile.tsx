@@ -238,7 +238,7 @@ export default function LandingMobile() {
       {/* Hero + Manifiesto con foto de fondo */}
       <div style={{
         position: 'relative',
-        background: `linear-gradient(rgba(10,10,10,.55), rgba(10,10,10,.55)), url('/img/hero-bg.png') center/cover no-repeat`,
+        background: `linear-gradient(rgba(10,10,10,.55), rgba(10,10,10,.55)), url('/img/hero-bg.jpg') center/cover no-repeat`,
         color: '#fff',
         borderBottom: '1.5px solid #fff',
       }}>
