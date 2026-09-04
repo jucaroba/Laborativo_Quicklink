@@ -50,6 +50,9 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
   icons: { icon: "/favicon.ico" },
+  verification: {
+    google: "ZCV8LpeYLVmK_47uu9-CCW0raeLv323BE-tKutcchyk",
+  },
 };
 
 const jsonLd = {
