@@ -25,7 +25,7 @@ const DIMENSIONES_COPY = [
 const CASO_GRUPO_MODELO: Caso = {
   cliente: 'Grupo Modelo / México',
   media: [
-    { type: 'video', videoId: 'ovDlsGJNJps' },
+    { type: 'video', videoId: 'MHuIighicG8' },
     { type: 'image', src: '/img/casos/grupo-modelo/1.jpeg', alt: 'Grupo Modelo — imagen 1' },
     { type: 'image', src: '/img/casos/grupo-modelo/2.jpeg', alt: 'Grupo Modelo — imagen 2' },
     { type: 'image', src: '/img/casos/grupo-modelo/3.jpeg', alt: 'Grupo Modelo — imagen 3' },
