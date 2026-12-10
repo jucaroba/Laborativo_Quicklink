@@ -44,6 +44,24 @@ const CASO_GRUPO_MODELO: Caso = {
   ],
 }
 
+const CASO_UBITS: Caso = {
+  cliente: 'UBITS / Colombia',
+  media: [
+    { type: 'video', videoId: 'o01Z9ks9O1k' },
+    { type: 'image', src: '/img/casos/ubits/1.jpeg', alt: 'UBITS — imagen 1' },
+    { type: 'image', src: '/img/casos/ubits/2.jpeg', alt: 'UBITS — imagen 2' },
+    { type: 'image', src: '/img/casos/ubits/3.jpeg', alt: 'UBITS — imagen 3' },
+  ],
+  reto: 'Volver a las raíces para descubrir nuevas formas de llegar más lejos.',
+  descriptionLead: 'Cuando UBITS quiso volver a sus raíces, elegimos el lugar donde todo comenzó: el corazón histórico de Bogotá.',
+  description: 'Allí, entre calles, historias y lugares llenos de significado, 100 personas se encontraron para vivir una carrera de aventura que las invitó a salir de su rutina, descubrirse desde otros lugares y reconocer la fuerza de construir juntos.\n\nPorque volver al origen no significa mirar atrás. A veces significa recordar qué nos une para encontrar nuevas maneras de avanzar.',
+  indicadores: [
+    { kind: 'percent', value: '100', label: 'personas viviendo una experiencia fuera de lo habitual.' },
+    { kind: 'percent', value: '10', label: 'estaciones para activar los valores a través de retos en sitios históricos de Bogotá.' },
+    { kind: 'percent', value: '1', label: 'experiencia para descubrir la fuerza de lo colectivo.' },
+  ],
+}
+
 const CASO_AB_INBEV_DIV: Caso = {
   cliente: 'AB INBEV - Alpina / Colombia, México, Ecuador',
   media: [
@@ -154,6 +172,7 @@ const CASO_GRUPO_ALPINA: Caso = {
 
 const CASOS: Caso[] = [
   CASO_GRUPO_MODELO,
+  CASO_UBITS,
   CASO_AB_INBEV_DIV,
   CASO_AB_INBEV_LID,
   CASO_PRIMAX,
