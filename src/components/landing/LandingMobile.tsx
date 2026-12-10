@@ -58,6 +58,23 @@ const CASO_UBITS: Caso = {
   ],
 }
 
+const CASO_FALABELLA_COM: Caso = {
+  cliente: 'Falabella.com - Home Delivery / Colombia',
+  media: [
+    { type: 'image', src: '/img/casos/falabella-com/1.jpeg', alt: 'Falabella.com Home Delivery — imagen 1' },
+    { type: 'image', src: '/img/casos/falabella-com/2.jpeg', alt: 'Falabella.com Home Delivery — imagen 2' },
+    { type: 'image', src: '/img/casos/falabella-com/3.jpeg', alt: 'Falabella.com Home Delivery — imagen 3' },
+  ],
+  reto: 'Detrás de cada entrega hay algo mucho más grande que un producto.',
+  descriptionLead: 'Porque cuando Home Delivery sale a la calle, no lleva simplemente productos de un lugar a otro. Lleva la ilusión de una hermana que quiere estar presente en el nacimiento de su sobrino, el cariño de un hijo que quiere sorprender a su mamá y el abrazo que dos hijos quieren hacerle llegar a su papá, aunque estén lejos.',
+  description: 'No es una caja: fue una experiencia diseñada para conectar al equipo con el verdadero significado de su trabajo. Los invitamos a mirar más allá de lo que transportan y reconocer el impacto que generan en la vida de las personas.\n\nPorque detrás de cada entrega hay una historia. Y ellos son parte de ella.',
+  indicadores: [
+    { kind: 'percent', value: '35', label: 'líderes fortaleciéndose como equipo para seguir moviendo la operación de envíos.' },
+    { kind: 'percent', value: '1', label: 'páramo convertido en escenario para vivir el verdadero significado de su trabajo.' },
+    { kind: 'percent', value: '97%', label: 'de NPS (Índice Neto de Promotores).' },
+  ],
+}
+
 const CASO_AB_INBEV_DIV: Caso = {
   cliente: 'AB INBEV - Alpina / Colombia, México, Ecuador',
   media: [
@@ -169,6 +186,7 @@ const CASO_GRUPO_ALPINA: Caso = {
 const CASOS: Caso[] = [
   CASO_GRUPO_MODELO,
   CASO_UBITS,
+  CASO_FALABELLA_COM,
   CASO_AB_INBEV_DIV,
   CASO_AB_INBEV_LID,
   CASO_PRIMAX,
