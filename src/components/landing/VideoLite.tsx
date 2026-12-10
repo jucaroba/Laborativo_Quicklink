@@ -131,6 +131,9 @@ function Player({ src, poster, title }: Props) {
         title={title}
         autoPlay
         playsInline
+        controlsList="nodownload noplaybackrate"
+        disablePictureInPicture
+        onContextMenu={(e) => e.preventDefault()}
         onClick={togglePlay}
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
