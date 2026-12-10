@@ -65,10 +65,10 @@ const CASO_UBITS: Caso = {
 const CASO_FALABELLA_COM: Caso = {
   cliente: 'Falabella.com - Home Delivery / Colombia',
   media: [
+    { type: 'image', src: '/img/casos/falabella-com/4.jpeg', alt: 'Falabella.com Home Delivery — imagen 4' },
     { type: 'image', src: '/img/casos/falabella-com/1.jpeg', alt: 'Falabella.com Home Delivery — imagen 1' },
     { type: 'image', src: '/img/casos/falabella-com/2.jpeg', alt: 'Falabella.com Home Delivery — imagen 2' },
     { type: 'image', src: '/img/casos/falabella-com/3.jpeg', alt: 'Falabella.com Home Delivery — imagen 3' },
-    { type: 'image', src: '/img/casos/falabella-com/4.jpeg', alt: 'Falabella.com Home Delivery — imagen 4' },
   ],
   reto: 'Detrás de cada entrega hay algo mucho más grande que un producto.',
   descriptionLead: 'Porque cuando Home Delivery sale a la calle, no lleva simplemente productos de un lugar a otro. Lleva la ilusión de una hermana que quiere estar presente en el nacimiento de su sobrino, el cariño de un hijo que quiere sorprender a su mamá y el abrazo que dos hijos quieren hacerle llegar a su papá, aunque estén lejos.',
