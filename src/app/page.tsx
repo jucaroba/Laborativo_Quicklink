@@ -25,7 +25,7 @@ const DIMENSIONES_COPY = [
 const CASO_GRUPO_MODELO: Caso = {
   cliente: 'Grupo Modelo / México',
   media: [
-    { type: 'file', src: '/video/casos/grupo-modelo.mp4', poster: '/img/casos/grupo-modelo/poster.jpeg' },
+    { type: 'file', src: '/video/casos/grupo-modelo.mp4', poster: '/img/casos/grupo-modelo/poster-v2.jpeg' },
     { type: 'image', src: '/img/casos/grupo-modelo/1.jpeg', alt: 'Grupo Modelo — imagen 1' },
     { type: 'image', src: '/img/casos/grupo-modelo/2.jpeg', alt: 'Grupo Modelo — imagen 2' },
     { type: 'image', src: '/img/casos/grupo-modelo/3.jpeg', alt: 'Grupo Modelo — imagen 3' },
@@ -47,7 +47,7 @@ const CASO_GRUPO_MODELO: Caso = {
 const CASO_UBITS: Caso = {
   cliente: 'UBITS / Colombia',
   media: [
-    { type: 'file', src: '/video/casos/ubits.mp4', poster: '/img/casos/ubits/poster.jpeg' },
+    { type: 'file', src: '/video/casos/ubits.mp4', poster: '/img/casos/ubits/poster-v2.jpeg' },
     { type: 'image', src: '/img/casos/ubits/1.jpeg', alt: 'UBITS — imagen 1' },
     { type: 'image', src: '/img/casos/ubits/2.jpeg', alt: 'UBITS — imagen 2' },
     { type: 'image', src: '/img/casos/ubits/3.jpeg', alt: 'UBITS — imagen 3' },
