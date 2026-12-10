@@ -43,7 +43,7 @@ const CASO_GRUPO_MODELO: Caso = {
 const CASO_UBITS: Caso = {
   cliente: 'UBITS / Colombia',
   media: [
-    { type: 'video', videoId: 'o01Z9ks9O1k' },
+    { type: 'file', src: '/video/casos/ubits.mp4', poster: '/img/casos/ubits/poster.jpeg' },
     { type: 'image', src: '/img/casos/ubits/1.jpeg', alt: 'UBITS — imagen 1' },
     { type: 'image', src: '/img/casos/ubits/2.jpeg', alt: 'UBITS — imagen 2' },
     { type: 'image', src: '/img/casos/ubits/3.jpeg', alt: 'UBITS — imagen 3' },

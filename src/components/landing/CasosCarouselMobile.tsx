@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
 import YouTubeLite from '@/components/landing/YouTubeLite'
+import VideoLite from '@/components/landing/VideoLite'
 import { type Caso, type Indicador } from '@/components/landing/CasosCarousel'
 
 type Props = {
@@ -39,6 +40,8 @@ export default function CasosCarouselMobile({ casos }: Props) {
           {currentMedia ? (
             currentMedia.type === 'video' ? (
               <YouTubeLite id={currentMedia.videoId} title={`Caso: ${active.cliente}`} />
+            ) : currentMedia.type === 'file' ? (
+              <VideoLite src={currentMedia.src} poster={currentMedia.poster} title={`Caso: ${active.cliente}`} />
             ) : (
               <Image
                 src={currentMedia.src}
